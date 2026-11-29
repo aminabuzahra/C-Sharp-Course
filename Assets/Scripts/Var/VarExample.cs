@@ -10,6 +10,7 @@ public class VarExample : MonoBehaviour
     {
         // SpriteRenderer sr = GetComponent<SpriteRenderer>();
         var sr = GetComponent<SpriteRenderer>();
+        // SpriteRenderer sr = GetComponent<SpriteRenderer>();
     }
     void Start()
     {
