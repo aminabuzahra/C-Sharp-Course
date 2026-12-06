@@ -5,7 +5,7 @@ namespace Lesson2
     public class MutliDimesnioalArrays : MonoBehaviour
     {
         byte[,] TicTacToe = new byte[3, 3]; // Number of rows, Number of columns --- 2 Dimensions
-        Vector3[,,] ThreeDModel = new Vector3[9, 9, 9]; // Number of rows, Number of columns --- 2 Dimensions
+        Vector3[,,] ThreeDModel = new Vector3[9, 9, 9]; // Number of rows, Number of columns --- 3 Dimensions
 
         void Start()
         {
