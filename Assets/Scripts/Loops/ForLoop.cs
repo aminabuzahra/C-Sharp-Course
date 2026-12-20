@@ -21,10 +21,10 @@ namespace Lesson4
 
         void Update() //! Please Do not Do this !!
         {
-            for (int i = 1; i <= 1_000_000_000; i++)
-            {
-                print(i);
-            }
+            // for (int i = 1; i <= 1_000_000_000; i++)
+            // {
+            //     print(i);
+            // }
         }
     }
 }
